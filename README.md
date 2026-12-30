@@ -11,9 +11,9 @@ Apollo Hospitals, the NHS or MedlinePlus. It gives no medical advice.
 Week 1 of 6: data collection, cleaning and EDA
 
 ## Data source
-- Source: to be confirmed with mentor
-- Date collected:
-- Licence:
+- NHS website, services pages: 111 articles, Open Government Licence v3.0
+- MedlinePlus, medical tests: 50 articles, public domain
+- Date collected: 31 December 2026
 
 ## Setup
 1. Install uv and Git
