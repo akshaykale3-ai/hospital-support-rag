@@ -43,3 +43,5 @@ jupyter
 nbconvert
 pytest
 python-dotenv
+sentence_transformers
+torch
